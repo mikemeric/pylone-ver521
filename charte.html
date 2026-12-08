@@ -1,0 +1,64 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pylône · charte graphique</title><meta name="theme-color" content="#13293D"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icone.svg"><link rel="stylesheet" href="pylone.css">
+<style>
+.ch{max-width:980px;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+.ch section{margin:2.8rem 0}
+.nuancier{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem}
+.nuance{border-radius:var(--r-m);overflow:hidden;background:var(--blanc)}
+.nuance div{height:92px}
+.nuance p{padding:.6rem .75rem;margin:0;font-size:.88rem}
+.nuance b{display:block}
+.typo{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+.typo div{background:var(--blanc);padding:1.2rem;border-radius:var(--r-m)}
+.regles{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.regles div{background:var(--blanc);padding:1rem 1.1rem;border-left:6px solid var(--verre)}
+.regles div.non{border-color:var(--laterite)}
+.logos{display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap}
+.logos img{width:120px;height:120px}
+.logos .inv{background:var(--blanc);color:var(--prusse);padding:1rem 1.4rem;display:flex;gap:.6rem;align-items:center;font-weight:700;font-size:1.6rem;border-radius:var(--r-m)}
+.logos .inv svg{width:48px;height:48px}
+@media(max-width:700px){.typo{grid-template-columns:1fr}}
+</style></head><body>
+<header class="barre"><a href="index.html" class="btn clair petit" style="color:#fff;border-color:#fff">Séances</a><span class="marque"><span>Pylône · charte graphique</span></span></header>
+<div class="danger-band"></div>
+<main class="ch">
+<h1>Charte graphique de Pylône</h1>
+<p>Pylône est le labo virtuel des TP de VER521. Son identité vient du terrain que les étudiants vont rejoindre : un poste source vu de près. Le bleu de Prusse des schémas unifilaires, l'acier galvanisé des charpentes, le vert des isolateurs en verre trempé, le jaune des plaques « Danger de mort » et la latérite rouge des pistes du Littoral.</p>
+
+<section><h2>Le symbole</h2>
+<p>Un pylône réduit à son trait, avec deux chaînes d'isolateurs en vert. Il se dessine d'un seul geste et reste lisible à 30 pixels dans la barre d'application. La bande jaune et bleue sous le symbole reprend le balisage des zones dangereuses : elle ne sert qu'à marquer l'entrée dans l'application et le danger, jamais comme décor.</p>
+<div class="logos"><img src="icons/icone.svg" alt="Icône Pylône"><div class="inv"><svg viewBox="0 0 64 64"><path d="M32 4 L20 60 M32 4 L44 60 M24 40 L40 40 M22 50 L42 50 M27 22 L37 22 M10 18 L54 18 M10 18 v8 M54 18 v8" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="10" cy="29" r="3.5" fill="#2A9D84"/><circle cx="54" cy="29" r="3.5" fill="#2A9D84"/></svg>Pylône</div></div>
+</section>
+
+<section><h2>Les couleurs et leur rôle</h2>
+<div class="nuancier">
+<div class="nuance"><div style="background:#13293D"></div><p><b>Bleu de Prusse</b>#13293D<br>Texte, barres, instruments de mesure</p></div>
+<div class="nuance"><div style="background:#E3E9E6"></div><p><b>Acier galvanisé</b>#E3E9E6<br>Fond de l'application</p></div>
+<div class="nuance"><div style="background:#2A9D84"></div><p><b>Verre d'isolateur</b>#2A9D84<br>Réussite, action principale, progression</p></div>
+<div class="nuance"><div style="background:#F2BE00"></div><p><b>Jaune danger</b>#F2BE00<br>Badges, points gagnés, focus clavier</p></div>
+<div class="nuance"><div style="background:#B5502A"></div><p><b>Latérite</b>#B5502A<br>Erreur, arc électrique, alarme de mesure</p></div>
+</div>
+<p style="margin-top:1rem">Le vert et la latérite sont réservés au jugement : vert pour juste, latérite pour faux. Un étudiant doit pouvoir lire son résultat avant de lire le texte.</p>
+</section>
+
+<section><h2>La typographie</h2>
+<div class="typo">
+<div><p style="font-size:2.2rem;font-weight:700;line-height:1;margin-bottom:.4rem">Space Grotesk</p><p>Titres, consignes et interface. Ses formes légèrement techniques rappellent le lettrage des plaques signalétiques. Graisses 400, 500 et 700.</p></div>
+<div><p class="mes" style="font-size:2.2rem;font-weight:700;line-height:1;margin-bottom:.4rem">312,4 A</p><p>JetBrains Mono, uniquement pour les valeurs mesurées et calculées : courants, tensions, points, codes. Les chiffres à chasse fixe ne sautent pas quand un curseur bouge.</p></div>
+</div></section>
+
+<section><h2>La progression : monter en tension</h2>
+<p>Les points de tous les TP s'additionnent sur 1000. L'étudiant change de niveau comme le réseau change de domaine de tension. Une jauge à aiguille, dessinée comme un galvanomètre, affiche le niveau en permanence ; les traits jaunes marquent les seuils.</p>
+<table class="rapport" style="padding:0;background:none"><tr><th>Niveau</th><th>Seuil</th></tr><tr><td>BT · Basse tension</td><td class="mes">0</td></tr><tr><td>HTA · Haute tension A</td><td class="mes">250</td></tr><tr><td>HTB · Haute tension B</td><td class="mes">500</td></tr><tr><td>THT · Très haute tension</td><td class="mes">800</td></tr></table>
+</section>
+
+<section><h2>Règles d'usage</h2>
+<div class="regles">
+<div><b>Oui.</b> Écrire les consignes à la deuxième personne, au présent : « Ouvrez le disjoncteur. »</div>
+<div><b>Oui.</b> Nommer les appareils comme sur le terrain et dans le cours du Pr Moukengue.</div>
+<div><b>Oui.</b> Expliquer chaque erreur par sa conséquence physique : « Arc électrique : un sectionneur ne coupe pas un courant de charge. »</div>
+<div class="non"><b>Non.</b> Le jaune danger en grande surface : il perd sa force d'alerte.</div>
+<div class="non"><b>Non.</b> Des capitales pour les titres ou les boutons, sauf sur la plaque « Danger de mort », qui reproduit l'objet réel.</div>
+<div class="non"><b>Non.</b> Une autre police pour « faire joli ». Deux familles suffisent.</div>
+</div></section>
+</main></body></html>
