@@ -1,4 +1,4 @@
-import{b as u,c as d,e as m,f as v,g as f,h,i as b,p as l,q as g,r as $}from"./commun-DMHW66N6.js";$();var n=m(),w=document.getElementById("app");function o(){let e=n.profil||{},i=f(n),E=h(i),s=d.find(t=>t.min>i);w.innerHTML=g(n,!1)+`<div class="danger-band"></div>
+import{b as u,c as d,e as m,f as v,g as f,h,i as b,p as l,q as g,r as $}from"./commun-SQLE27NZ.js";$();var n=m(),w=document.getElementById("app");function o(){let e=n.profil||{},i=f(n),E=h(i),s=d.find(t=>t.min>i);w.innerHTML=g(n,!1)+`<div class="danger-band"></div>
   <main class="accueil">
     <section class="intro">
       <div>
