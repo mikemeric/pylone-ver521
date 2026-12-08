@@ -171,7 +171,7 @@ dialog.cadrage li{margin:.25rem 0}
 .bareme{width:100%;border-collapse:collapse;margin:.3rem 0 1rem;font-size:.95rem}
 .bareme td{border-bottom:1px solid var(--acier-2);padding:.3rem 0}
 .bareme td.mes{text-align:right}
-.consignes-btn{position:fixed;left:.8rem;top:78px;z-index:6;background:var(--blanc)}
+.consignes-btn{position:absolute;left:.8rem;top:78px;z-index:6;background:var(--blanc)}
 .survol{position:absolute;pointer-events:none;background:var(--prusse);color:var(--blanc);font-size:.85rem;padding:.25rem .55rem;border-radius:var(--r-s);white-space:nowrap;z-index:3}
 .survol[hidden]{display:none}
 .explication{background:var(--verre-pale);border-left:4px solid var(--verre);padding:.55rem .75rem;margin:.2rem 0 1rem;font-size:.92rem;border-radius:0 var(--r-s) var(--r-s) 0}
