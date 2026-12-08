@@ -162,3 +162,18 @@ button,input,select{font:inherit;color:inherit}
   .rapport{padding:0;max-width:none}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* Fiche de cadrage, survol, explications */
+dialog.intro{max-height:calc(100dvh - 2rem);overflow:auto;border:0;border-top:8px solid var(--verre);border-radius:var(--r-m);padding:1.4rem 1.5rem;max-width:560px;width:calc(100% - 2rem);color:var(--prusse);background:var(--blanc)}
+dialog.intro::backdrop{background:rgba(19,41,61,.55)}
+dialog.intro ul{padding-left:1.2rem;margin:.3rem 0 1rem}
+dialog.intro li{margin:.25rem 0}
+.bareme{width:100%;border-collapse:collapse;margin:.3rem 0 1rem;font-size:.95rem}
+.bareme td{border-bottom:1px solid var(--acier-2);padding:.3rem 0}
+.bareme td.mes{text-align:right}
+.consignes-btn{position:fixed;left:.8rem;top:78px;z-index:6;background:var(--blanc)}
+.survol{position:absolute;pointer-events:none;background:var(--prusse);color:var(--blanc);font-size:.85rem;padding:.25rem .55rem;border-radius:var(--r-s);white-space:nowrap;z-index:3}
+.survol[hidden]{display:none}
+.explication{background:var(--verre-pale);border-left:4px solid var(--verre);padding:.55rem .75rem;margin:.2rem 0 1rem;font-size:.92rem;border-radius:0 var(--r-s) var(--r-s) 0}
+
+@media print{.consignes-btn{display:none}}
