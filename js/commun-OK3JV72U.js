@@ -4226,7 +4226,7 @@ void main() {
   <main class="labo">
     <div class="scene" id="scene"><div id="chargement" class="etiquette" style="left:50%;top:45%;bottom:auto;transform:translateX(-50%)">Chargement de la sc\xE8ne 3D\u2026</div><div class="etiquette" id="etq"></div></div>
     <aside class="panneau"><div class="onglets" id="onglets"></div><div class="contenu" id="contenu"></div></aside>
-  </main>`,s.sur(()=>{let t=document.querySelector(".barre");t&&(t.outerHTML=ou(s.etat))}),Fg(s),df(s)}function Fg(s,t=!1){let e=Rf[s.id],n=Ef.find(a=>a.id===s.id);if(!e)return;document.getElementById("intro")?.remove();let i=document.createElement("dialog");if(i.id="intro",i.className="intro",i.innerHTML=`<form method="dialog">
+  </main>`,s.sur(()=>{let t=document.querySelector(".barre");t&&(t.outerHTML=ou(s.etat))}),Fg(s),df(s)}function Fg(s,t=!1){let e=Rf[s.id],n=Ef.find(a=>a.id===s.id);if(!e)return;document.getElementById("intro")?.remove();let i=document.createElement("dialog");if(i.id="intro",i.className="cadrage",i.innerHTML=`<form method="dialog">
     <p class="mes" style="margin:0 0 .3rem;font-size:.85rem">S\xE9ance ${n.seance} \xB7 ${e.duree} \xB7 cours ${e.chap}</p>
     <h2>${n.titre}</h2>
     <h3>\xC0 la fin de ce TP, vous saurez :</h3><ul>${e.obj.map(a=>`<li>${a}</li>`).join("")}</ul>

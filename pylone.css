@@ -164,10 +164,10 @@ button,input,select{font:inherit;color:inherit}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
 /* Fiche de cadrage, survol, explications */
-dialog.intro{max-height:calc(100dvh - 2rem);overflow:auto;border:0;border-top:8px solid var(--verre);border-radius:var(--r-m);padding:1.4rem 1.5rem;max-width:560px;width:calc(100% - 2rem);color:var(--prusse);background:var(--blanc)}
-dialog.intro::backdrop{background:rgba(19,41,61,.55)}
-dialog.intro ul{padding-left:1.2rem;margin:.3rem 0 1rem}
-dialog.intro li{margin:.25rem 0}
+dialog.cadrage{max-height:calc(100dvh - 2rem);overflow:auto;border:0;border-top:8px solid var(--verre);border-radius:var(--r-m);padding:1.4rem 1.5rem;max-width:560px;width:calc(100% - 2rem);color:var(--prusse);background:var(--blanc)}
+dialog.cadrage::backdrop{background:rgba(19,41,61,.55)}
+dialog.cadrage ul{padding-left:1.2rem;margin:.3rem 0 1rem}
+dialog.cadrage li{margin:.25rem 0}
 .bareme{width:100%;border-collapse:collapse;margin:.3rem 0 1rem;font-size:.95rem}
 .bareme td{border-bottom:1px solid var(--acier-2);padding:.3rem 0}
 .bareme td.mes{text-align:right}
