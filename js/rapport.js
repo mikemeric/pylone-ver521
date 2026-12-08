@@ -1,24 +1,24 @@
-import{b as p,d as h,e as g,g as $,h as b,i as v,j as f,k as u,q as y,r as E}from"./commun-TWC5UOW7.js";E();var i=g(),r=i.profil||{},x={tp1:{ident:"Identification des appareils",consig:"Consignation de la trav\xE9e",quest:"Questions"},tp2:{explo:"Exploration des tensions",calcul:"Calcul de la ligne",decision:"Choix de la tension",quest:"Questions"},tp3:{explo:"Exploration de la port\xE9e",calcul:"Calcul de fl\xE8che et de support",decision:"Choix de l\u2019armement",quest:"Questions"},tp4:{explo:"Exploration du transit",calcul:"Calcul de la ligne 225 kV",decision:"Inversion du transit",quest:"Questions"}},I=t=>t.fin?Math.round((t.fin-t.debut)/6e4)+" min":"en cours",C=$(i),j=b(C),d=p.flatMap(t=>t.tps).filter(t=>i.tp[t.id]?.termine),S=f(d.map(t=>u(r,t.id,i.tp[t.id].score)).join("")+(r.matricule||""));document.getElementById("app").innerHTML=y(i)+`<main class="rapport">
+import{b as p,d as h,e as g,g as $,h as v,i as b,j as f,k as u,q as y,r as E}from"./commun-I47FKSTK.js";E();var i=g(),a=i.profil||{},S={tp1:{ident:"Identification des appareils",consig:"Consignation de la trav\xE9e",quest:"Questions"},tp2:{explo:"Exploration des tensions",calcul:"Calcul de la ligne",decision:"Choix de la tension",quest:"Questions"},tp3:{explo:"Exploration de la port\xE9e",calcul:"Calcul de fl\xE8che et de support",decision:"Choix de l\u2019armement",quest:"Questions"},tp5:{montage:"Montage de la d\xE9rivation",mono:"Bifurcation monophas\xE9e",calcul:"Calcul de section",decision:"Choix de la section",quest:"Questions"},tp4:{explo:"Exploration du transit",calcul:"Calcul de la ligne 225 kV",decision:"Inversion du transit",quest:"Questions"}},I=t=>t.fin?Math.round((t.fin-t.debut)/6e4)+" min":"en cours",C=$(i),j=v(C),c=p.flatMap(t=>t.tps).filter(t=>i.tp[t.id]?.termine),x=f(c.map(t=>u(a,t.id,i.tp[t.id].score)).join("")+(a.matricule||""));document.getElementById("app").innerHTML=y(i)+`<main class="rapport">
   <div class="entete-rapport">
     <div><h1 style="font-size:1.9rem">Rapport de travaux pratiques</h1>
       <p>VER521 Transport et distribution de l'\xE9nergie \xE9lectrique<br>Licence de technologie VER, d\xE9partement GIM, IUT de Douala</p></div>
-    <div style="text-align:right"><p class="note-finale">${d.length?(d.reduce((t,o)=>t+i.tp[o.id].score,0)/d.length/5).toFixed(1):"\u2013"}<small style="font-size:1rem"> / 20</small></p><p>moyenne des TP termin\xE9s</p></div>
+    <div style="text-align:right"><p class="note-finale">${c.length?(c.reduce((t,o)=>t+i.tp[o.id].score,0)/c.length/5).toFixed(1):"\u2013"}<small style="font-size:1rem"> / 20</small></p><p>moyenne des TP termin\xE9s</p></div>
   </div>
-  <table><tr><th>\xC9tudiant</th><td>${r.nom||"<em>fiche non remplie</em>"}</td><th>Matricule</th><td>${r.matricule||""}</td></tr>
-    <tr><th>Groupe</th><td>${r.groupe||""}</td><th>\xC9dit\xE9 le</th><td>${new Date().toLocaleString("fr-FR")}</td></tr>
+  <table><tr><th>\xC9tudiant</th><td>${a.nom||"<em>fiche non remplie</em>"}</td><th>Matricule</th><td>${a.matricule||""}</td></tr>
+    <tr><th>Groupe</th><td>${a.groupe||""}</td><th>\xC9dit\xE9 le</th><td>${new Date().toLocaleString("fr-FR")}</td></tr>
     <tr><th>Niveau</th><td>${j.nom} (${j.code})</td><th>Points</th><td class="mes">${C} / ${h}</td></tr></table>
 
-  ${p.map(t=>{let o=t.tps.filter(a=>i.tp[a.id]);if(!o.length)return"";let m=v(i,t);return`<h2>S\xE9ance ${t.n} : ${t.titre}${m!=null?` <span class="mes" style="float:right">${m.toFixed(1)} / 20</span>`:""}</h2>`+o.map(a=>{let n=i.tp[a.id],c=n.journal.filter(e=>e.type==="err");return`<h3>${a.titre} ${n.termine?"":"(non termin\xE9)"}</h3>
+  ${p.map(t=>{let o=t.tps.filter(r=>i.tp[r.id]);if(!o.length)return"";let m=b(i,t);return`<h2>S\xE9ance ${t.n} : ${t.titre}${m!=null?` <span class="mes" style="float:right">${m.toFixed(1)} / 20</span>`:""}</h2>`+o.map(r=>{let n=i.tp[r.id],d=n.journal.filter(e=>e.type==="err");return`<h3>${r.titre} ${n.termine?"":"(non termin\xE9)"}</h3>
       <table><tr><th>Partie</th><th style="text-align:right">Points</th></tr>
-        ${Object.entries(n.parties).map(([e,s])=>`<tr><td>${x[a.id]?.[e]||e}</td><td class="n">${Math.round(s.pts)}</td></tr>`).join("")}
+        ${Object.entries(n.parties).map(([e,s])=>`<tr><td>${S[r.id]?.[e]||e}</td><td class="n">${Math.round(s.pts)}</td></tr>`).join("")}
         <tr><th>Total</th><th class="n" style="text-align:right">${n.termine?n.score:Math.round(Object.values(n.parties).reduce((e,s)=>e+s.pts,0))} / 100</th></tr></table>
-      <p>Dur\xE9e : ${I(n)}. Indices utilis\xE9s : ${n.indices}. Erreurs : ${c.length}. ${n.badges.map(e=>`<span class="badge">${e}</span>`).join(" ")}</p>
+      <p>Dur\xE9e : ${I(n)}. Indices utilis\xE9s : ${n.indices}. Erreurs : ${d.length}. ${n.badges.map(e=>`<span class="badge">${e}</span>`).join(" ")}</p>
       ${(()=>{let e=Object.entries(n.reponses).filter(([,s])=>s&&typeof s=="object"&&"attendu"in s);return e.length?`<table><tr><th>Grandeur calcul\xE9e</th><th>Saisie</th><th>Attendue</th><th>Essais</th></tr>${e.map(([s,l])=>`<tr><td>${s}</td><td class="n">${l.saisie??""}</td><td class="n">${l.ok||l.essais>=3?(+l.attendu).toFixed(2):""}</td><td class="n">${l.essais||0}</td></tr>`).join("")}</table>`:""})()}
-      ${c.length?`<p><strong>Erreurs \xE0 retravailler :</strong></p><ul>${c.map(e=>`<li>${e.msg}</li>`).join("")}</ul>`:""}
+      ${d.length?`<p><strong>Erreurs \xE0 retravailler :</strong></p><ul>${d.map(e=>`<li>${e.msg}</li>`).join("")}</ul>`:""}
       ${n.termine?`<p>Code du TP : <span class="code-verif">${n.code}</span></p>`:""}`}).join("")}).join("")||"<p>Aucun TP commenc\xE9 pour le moment.</p>"}
 
   <h2>Code de v\xE9rification du rapport</h2>
-  <p><span class="code-verif">${S}</span></p>
+  <p><span class="code-verif">${x}</span></p>
   <p style="font-size:.9rem">L'enseignant peut recalculer chaque code \xE0 partir du matricule et du score : une note modifi\xE9e \xE0 la main ne correspond plus au code.</p>
   <div class="actions pas-imprimer">
     <button class="btn" onclick="print()">Imprimer ou enregistrer en PDF</button>
@@ -28,4 +28,4 @@ import{b as p,d as h,e as g,g as $,h as b,i as v,j as f,k as u,q as y,r as E}fro
     <div class="calc" style="grid-template-columns:1fr 1fr"><label>Matricule</label><input id="vm"><label>TP (ex. tp1)</label><input id="vt"><label>Score sur 100</label><input id="vs"></div>
     <button class="btn petit" id="vb">Calculer le code attendu</button> <span class="code-verif" id="vr"></span>
   </details>
-</main>`;document.getElementById("json").onclick=()=>{let t=document.createElement("a");t.href=URL.createObjectURL(new Blob([JSON.stringify({...i,code:S,edite:new Date().toISOString()},null,1)],{type:"application/json"})),t.download=`VER521_${r.matricule||"rapport"}.json`,t.click()};document.getElementById("vb").onclick=()=>{document.getElementById("vr").textContent=u({matricule:vm.value},vt.value.trim().toLowerCase(),+vs.value)};
+</main>`;document.getElementById("json").onclick=()=>{let t=document.createElement("a");t.href=URL.createObjectURL(new Blob([JSON.stringify({...i,code:x,edite:new Date().toISOString()},null,1)],{type:"application/json"})),t.download=`VER521_${a.matricule||"rapport"}.json`,t.click()};document.getElementById("vb").onclick=()=>{document.getElementById("vr").textContent=u({matricule:vm.value},vt.value.trim().toLowerCase(),+vs.value)};
