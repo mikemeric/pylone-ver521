@@ -1,4 +1,4 @@
-import{n as d,o as p,p as f,q as l}from"./commun-I47FKSTK.js";function b(e){document.getElementById("app").innerHTML=l(e.etat)+`
+import{n as d,o as p,p as f,q as l}from"./commun-A6JWNIAW.js";function b(e){document.getElementById("app").innerHTML=l(e.etat)+`
   <main class="labo">
     <div class="scene" id="scene"><div id="chargement" class="etiquette" style="left:50%;top:45%;bottom:auto;transform:translateX(-50%)">Chargement de la sc\xE8ne 3D\u2026</div><div class="etiquette" id="etq"></div></div>
     <aside class="panneau"><div class="onglets" id="onglets"></div><div class="contenu" id="contenu"></div></aside>
